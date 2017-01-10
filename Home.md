@@ -1,6 +1,6 @@
 Baaki Hai Application
 
-Design Document
+---Design Document
 Author: Jagdeep Pujani
            Date: 10th January 2017
 In a few words
