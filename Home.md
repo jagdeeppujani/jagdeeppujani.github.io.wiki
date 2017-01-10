@@ -1,6 +1,7 @@
 Baaki Hai Application
+
 Design Document
- Author: Jagdeep Pujani
+Author: Jagdeep Pujani
            Date: 10th January 2017
 In a few words
 An Application that keeps a track on your balance money with someone, for example a shopkeeper, owner of a canteen or a food court etc.
